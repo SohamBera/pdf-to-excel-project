@@ -1,0 +1,10 @@
+Flask
+pdfplumber
+openpyxl
+pandas
+python-dateutil
+requests
+beautifulsoup4
+lxml
+selenium
+webdriver-manager

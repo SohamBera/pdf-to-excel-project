@@ -1,0 +1,731 @@
+=== PAGE 1 - LAYOUT ===
+                                                                                  
+                                  Customer Creation                               
+                                                                                  
+                                                                                  
+  Type of Customer                ZSUB - RSSD Sub-Dealer                          
+                                                                                  
+  Name of Customer                R.K Traders                                     
+                                                                                  
+                                                                                  
+  Company Code                    1010 - SCL-STAR CEMENT LTD.                     
+                                                                                  
+  Customer Group                  12 - RSSD                                       
+                                                                                  
+                                                                                  
+  Sales Group                     104 - TURA HILLS                                
+                                                                                  
+  Region                          NE                                              
+                                                                                  
+                                                                                  
+  Zone                            E2                                              
+                                                                                  
+  Sub Zone                        E                                               
+                                                                                  
+                                                                                  
+  State                           MEGHALAYA                                       
+                                                                                  
+  Sales Office                    1000 - GUWAHATI OFFICE                          
+                                                                                  
+                                                                                  
+  SAP Dealer code to be mapped Search Term 1000000767                             
+  2                                                                               
+                                                                                  
+  Search Term 1- Old customer code                                                
+                                                                                  
+                                                                                  
+  Search Term 2 - District                                                        
+                                                                                  
+  Mobile Number                   9862635818                                      
+                                                                                  
+                                                                                  
+  E-Mail ID                       jchsaha@gmail.com                               
+                                                                                  
+  Lattitude                       26.162176                                       
+                                                                                  
+                                                                                  
+  Longitude                       91.771445                                       
+                                                                                  
+                                   Customer Address                               
+                                                                                  
+                                                                                  
+  Name of the Customers (Trade Name or R.K Traders                                
+  Legal Name)                                                                     
+                                                                                  
+  Mobile Number                   9862635818                                      
+                                                                                  
+                                                                                  
+  E-mail                          jchsaha@gmail.com                               
+                                                                                  
+  Address 1                       Killapara                                       
+                                                                                  
+                                                                                  
+  Address 2                       Dalu                                            
+                                                                                  
+                                                                                  
+
+=== PAGE 1 - STANDARD ===
+Customer Creation
+Type of Customer ZSUB - RSSD Sub-Dealer
+Name of Customer R.K Traders
+Company Code 1010 - SCL-STAR CEMENT LTD.
+Customer Group 12 - RSSD
+Sales Group 104 - TURA HILLS
+Region NE
+Zone E2
+Sub Zone E
+State MEGHALAYA
+Sales Office 1000 - GUWAHATI OFFICE
+SAP Dealer code to be mapped Search Term 1000000767
+2
+Search Term 1- Old customer code
+Search Term 2 - District
+Mobile Number 9862635818
+E-Mail ID jchsaha@gmail.com
+Lattitude 26.162176
+Longitude 91.771445
+Customer Address
+Name of the Customers (Trade Name or R.K Traders
+Legal Name)
+Mobile Number 9862635818
+E-mail jchsaha@gmail.com
+Address 1 Killapara
+Address 2 Dalu
+
+=== PAGE 1 - TABLES ===
+Customer Creation | 
+Type of Customer | ZSUB - RSSD Sub-Dealer
+Name of Customer | R.K Traders
+Company Code | 1010 - SCL-STAR CEMENT LTD.
+Customer Group | 12 - RSSD
+Sales Group | 104 - TURA HILLS
+Region | NE
+Zone | E2
+Sub Zone | E
+State | MEGHALAYA
+Sales Office | 1000 - GUWAHATI OFFICE
+SAP Dealer code to be mapped Search Term
+2 | 1000000767
+Search Term 1- Old customer code | 
+Search Term 2 - District | 
+Mobile Number | 9862635818
+E-Mail ID | jchsaha@gmail.com
+Lattitude | 26.162176
+Longitude | 91.771445
+Customer Address | 
+Name of the Customers (Trade Name or
+Legal Name) | R.K Traders
+Mobile Number | 9862635818
+E-mail | jchsaha@gmail.com
+Address 1 | Killapara
+Address 2 | Dalu
+
+
+=== PAGE 1 - WORDS ===
+Customer Creation
+Type of Customer ZSUB - RSSD Sub-Dealer
+Name of Customer R.K Traders
+Company Code 1010 - SCL-STAR CEMENT LTD.
+Customer Group 12 - RSSD
+Sales Group 104 - TURA HILLS
+Region NE
+Zone E2
+Sub Zone E
+State MEGHALAYA
+Sales Office 1000 - GUWAHATI OFFICE
+SAP Dealer code to be mapped Search Term 1000000767
+2
+Search Term 1- Old customer code
+Search Term 2 - District
+Mobile Number 9862635818
+E-Mail ID jchsaha@gmail.com
+Lattitude 26.162176
+Longitude 91.771445
+Customer Address
+Name of the Customers (Trade Name or R.K Traders
+Legal Name)
+Mobile Number 9862635818
+E-mail jchsaha@gmail.com
+Address 1 Killapara
+Address 2 Dalu
+
+
+
+=== PAGE 2 - LAYOUT ===
+                                                                                  
+  Address 3                                                                       
+                                                                                  
+  Address 4                                                                       
+                                                                                  
+                                                                                  
+  PIN                             794103                                          
+                                                                                  
+  City                            Silkhigiri                                      
+                                                                                  
+                                                                                  
+  District                        West Garo Hills                                 
+                                                                                  
+  State                           Megalaya                                        
+                                                                                  
+                                                                                  
+  Whatsapp No.                    9862635818                                      
+                                                                                  
+  Date of Birth                   16-12-1966                                      
+                                                                                  
+                                                                                  
+  Date of Anniversary                                                             
+                                                                                  
+  Counter Potential - Maximum     50                                              
+                                                                                  
+  Counter Potential - Minimum     30                                              
+                                                                                  
+                                                                                  
+                                    GSTIN Details                                 
+                                                                                  
+  Is GST Present                  Yes                                             
+                                                                                  
+                                                                                  
+  GSTIN                           17ABFFR6980A1Z4                                 
+                                                                                  
+  Trade Name                      M/S R.K Traders                                 
+                                                                                  
+                                                                                  
+  Legal Name                      R.K Traders                                     
+                                                                                  
+  Reg Date                        20/09/2022                                      
+                                                                                  
+                                                                                  
+  City                            Barengapara                                     
+                                                                                  
+  Type                            Partnership                                     
+                                                                                  
+                                                                                  
+  Building No.                    214                                             
+                                                                                  
+  District Code                   West Garo Hills                                 
+                                                                                  
+                                                                                  
+  State Code                      Meghalaya                                       
+                                                                                  
+  Street                          NH 217                                          
+                                                                                  
+                                                                                  
+  PIN Code                        794103                                          
+                                                                                  
+                                     PAN Details                                  
+                                                                                  
+                                                                                  
+  PAN                             ABFFR6980A                                      
+
+=== PAGE 2 - STANDARD ===
+Address 3
+Address 4
+PIN 794103
+City Silkhigiri
+District West Garo Hills
+State Megalaya
+Whatsapp No. 9862635818
+Date of Birth 16-12-1966
+Date of Anniversary
+Counter Potential - Maximum 50
+Counter Potential - Minimum 30
+GSTIN Details
+Is GST Present Yes
+GSTIN 17ABFFR6980A1Z4
+Trade Name M/S R.K Traders
+Legal Name R.K Traders
+Reg Date 20/09/2022
+City Barengapara
+Type Partnership
+Building No. 214
+District Code West Garo Hills
+State Code Meghalaya
+Street NH 217
+PIN Code 794103
+PAN Details
+PAN ABFFR6980A
+
+=== PAGE 2 - TABLES ===
+Address 3 | 
+Address 4 | 
+PIN | 794103
+City | Silkhigiri
+District | West Garo Hills
+State | Megalaya
+Whatsapp No. | 9862635818
+Date of Birth | 16-12-1966
+Date of Anniversary | 
+Counter Potential - Maximum | 50
+Counter Potential - Minimum | 30
+GSTIN Details | 
+Is GST Present | Yes
+GSTIN | 17ABFFR6980A1Z4
+Trade Name | M/S R.K Traders
+Legal Name | R.K Traders
+Reg Date | 20/09/2022
+City | Barengapara
+Type | Partnership
+Building No. | 214
+District Code | West Garo Hills
+State Code | Meghalaya
+Street | NH 217
+PIN Code | 794103
+PAN Details | 
+PAN | ABFFR6980A
+
+
+=== PAGE 2 - WORDS ===
+Address 3
+Address 4
+PIN 794103
+City Silkhigiri
+District West Garo Hills
+State Megalaya
+Whatsapp No. 9862635818
+Date of Birth 16-12-1966
+Date of Anniversary
+Counter Potential - Maximum 50
+Counter Potential - Minimum 30
+GSTIN Details
+Is GST Present Yes
+GSTIN 17ABFFR6980A1Z4
+Trade Name M/S R.K Traders
+Legal Name R.K Traders
+Reg Date 20/09/2022
+City Barengapara
+Type Partnership
+Building No. 214
+District Code West Garo Hills
+State Code Meghalaya
+Street NH 217
+PIN Code 794103
+PAN Details
+PAN ABFFR6980A
+
+
+
+=== PAGE 3 - LAYOUT ===
+                                                                                  
+  PAN Holder Name                 R.K TRADERS                                     
+                                                                                  
+  PAN Status                      VALID                                           
+                                                                                  
+                                                                                  
+  PAN - Aadhaar Linking Status    NA                                              
+                                                                                  
+                                     Bank Details                                 
+                                                                                  
+                                                                                  
+  IFSC Number                     SBIN0003411                                     
+                                                                                  
+  Account Number                  41271721857                                     
+                                                                                  
+                                                                                  
+  Name of Account Holder          R K TRADERS                                     
+                                                                                  
+  Bank Name                       STATE BANK OF INDIA                             
+                                                                                  
+                                                                                  
+  Bank Branch                     BARENGAPARA                                     
+                                                                                  
+                                   Aadhaar Details                                
+                                                                                  
+  Is Aadhaar Linked with Mobile?  No                                              
+                                                                                  
+                                                                                  
+  Aadhaar Number                  XXXX XXXX 9398                                  
+                                                                                  
+  Name                            JATAN CHANDRA SAHA                              
+                                                                                  
+                                                                                  
+  Gender                          MALE                                            
+                                                                                  
+  DOB                             16/12/1966                                      
+                                                                                  
+                                                                                  
+  Address                         C/O JYOTISH CHANDRA SAHA 211 KILLAPARA KILLAPARA
+                                  EAST WEST GARO HILLS MEGHALAYA 794103           
+                                                                                  
+                                                                                  
+  PIN                             794103                                          
+                                                                                  
+  City                            Killapara                                       
+                                                                                  
+                                                                                  
+  State                           Meghalaya                                       
+                                                                                  
+                                 Supporting Document                              
+                                                                                  
+                                     Zone Details                                 
+                                                                                  
+                                                                                  
+  Logistics Transportation Zone                                                   
+                                                                                  
+  Transportation Zone Description                                                 
+                                                                                  
+                                                                                  
+  Transportation Zone Code                                                        
+                                                                                  
+  Postal Code                                                                     
+                                                                                  
+                                                                                  
+
+=== PAGE 3 - STANDARD ===
+PAN Holder Name R.K TRADERS
+PAN Status VALID
+PAN - Aadhaar Linking Status NA
+Bank Details
+IFSC Number SBIN0003411
+Account Number 41271721857
+Name of Account Holder R K TRADERS
+Bank Name STATE BANK OF INDIA
+Bank Branch BARENGAPARA
+Aadhaar Details
+Is Aadhaar Linked with Mobile? No
+Aadhaar Number XXXX XXXX 9398
+Name JATAN CHANDRA SAHA
+Gender MALE
+DOB 16/12/1966
+Address C/O JYOTISH CHANDRA SAHA 211 KILLAPARA KILLAPARA
+EAST WEST GARO HILLS MEGHALAYA 794103
+PIN 794103
+City Killapara
+State Meghalaya
+Supporting Document
+Zone Details
+Logistics Transportation Zone
+Transportation Zone Description
+Transportation Zone Code
+Postal Code
+
+=== PAGE 3 - TABLES ===
+PAN Holder Name | R.K TRADERS
+PAN Status | VALID
+PAN - Aadhaar Linking Status | NA
+Bank Details | 
+IFSC Number | SBIN0003411
+Account Number | 41271721857
+Name of Account Holder | R K TRADERS
+Bank Name | STATE BANK OF INDIA
+Bank Branch | BARENGAPARA
+Aadhaar Details | 
+Is Aadhaar Linked with Mobile? | No
+Aadhaar Number | XXXX XXXX 9398
+Name | JATAN CHANDRA SAHA
+Gender | MALE
+DOB | 16/12/1966
+Address | C/O JYOTISH CHANDRA SAHA 211 KILLAPARA KILLAPARA
+EAST WEST GARO HILLS MEGHALAYA 794103
+PIN | 794103
+City | Killapara
+State | Meghalaya
+Supporting Document | 
+Zone Details | 
+Logistics Transportation Zone | 
+Transportation Zone Description | 
+Transportation Zone Code | 
+Postal Code | 
+
+
+=== PAGE 3 - WORDS ===
+PAN Holder Name R.K TRADERS
+PAN Status VALID
+PAN - Aadhaar Linking Status NA
+Bank Details
+IFSC Number SBIN0003411
+Account Number 41271721857
+Name of Account Holder R K TRADERS
+Bank Name STATE BANK OF INDIA
+Bank Branch BARENGAPARA
+Aadhaar Details
+Is Aadhaar Linked with Mobile? No
+Aadhaar Number XXXX XXXX 9398
+Name JATAN CHANDRA SAHA
+Gender MALE
+DOB 16/12/1966
+Address C/O JYOTISH CHANDRA SAHA 211 KILLAPARA KILLAPARA
+EAST WEST GARO HILLS MEGHALAYA 794103
+PIN 794103
+City Killapara
+State Meghalaya
+Supporting Document
+Zone Details
+Logistics Transportation Zone
+Transportation Zone Description
+Transportation Zone Code
+Postal Code
+
+
+
+=== PAGE 4 - LAYOUT ===
+                                                                                  
+  Logistics team to vet the T zone selected by No                                 
+  Sales Officer                                                                   
+                                                                                  
+                                                                                  
+  Selection of Available T Zones from T Zone 7941030002 - DALU                    
+  Master list, if found.                                                          
+                                                                                  
+  If NEW T Zone need to be created, details                                       
+                                                                                  
+  to be provided by Logistics team                                                
+                                                                                  
+  Date of Appointment             29-12-2025                                      
+                                                                                  
+                                                                                  
+                                    Other Details                                 
+                                                                                  
+  Delivering Plant                                                                
+                                                                                  
+                                                                                  
+  Plant Name                                                                      
+                                                                                  
+  Plant Code                                                                      
+                                                                                  
+  Incoterns                                                                       
+                                                                                  
+                                                                                  
+  Incoterns                                                                       
+                                                                                  
+  Incoterns Code                                                                  
+                                                                                  
+                                                                                  
+  Security Deposit Amount details to filled                                       
+  up, as per checque received by Customer /                                       
+                                                                                  
+  Dealer                                                                          
+                                                                                  
+  Credit Limit (In Rs.)                                                           
+                                                                                  
+  Regional Head to be mapped      51006247                                        
+                                                                                  
+                                                                                  
+  Zonal Head to be mapped         E11001891                                       
+                                                                                  
+  Sub-Zonal Head (RSM) to be mapped E11001892                                     
+                                                                                  
+                                                                                  
+  Area Sales Manager to be mapped E1200125                                        
+                                                                                  
+  Sales Officer to be mapped      E2600025                                        
+                                                                                  
+                                                                                  
+  Sales Promoter to be mapped                                                     
+                                                                                  
+  Sales Promoter Number                                                           
+                                                                                  
+                                                                                  
+  Internal control code                                                           
+                                                                                  
+  SAP CODE                                                                        
+                                                                                  
+                                                                                  
+  Initiator Name                  SUBANKAR DAS                                    
+                                                                                  
+
+=== PAGE 4 - STANDARD ===
+Logistics team to vet the T zone selected by No
+Sales Officer
+Selection of Available T Zones from T Zone 7941030002 - DALU
+Master list, if found.
+If NEW T Zone need to be created, details
+to be provided by Logistics team
+Date of Appointment 29-12-2025
+Other Details
+Delivering Plant
+Plant Name
+Plant Code
+Incoterns
+Incoterns
+Incoterns Code
+Security Deposit Amount details to filled
+up, as per checque received by Customer /
+Dealer
+Credit Limit (In Rs.)
+Regional Head to be mapped 51006247
+Zonal Head to be mapped E11001891
+Sub-Zonal Head (RSM) to be mapped E11001892
+Area Sales Manager to be mapped E1200125
+Sales Officer to be mapped E2600025
+Sales Promoter to be mapped
+Sales Promoter Number
+Internal control code
+SAP CODE
+Initiator Name SUBANKAR DAS
+
+=== PAGE 4 - TABLES ===
+Logistics team to vet the T zone selected by
+Sales Officer | No
+Selection of Available T Zones from T Zone
+Master list, if found. | 7941030002 - DALU
+If NEW T Zone need to be created, details
+to be provided by Logistics team | 
+Date of Appointment | 29-12-2025
+Other Details | 
+Delivering Plant | 
+Plant Name | 
+Plant Code | 
+Incoterns | 
+Incoterns | 
+Incoterns Code | 
+Security Deposit Amount details to filled
+up, as per checque received by Customer /
+Dealer | 
+Credit Limit (In Rs.) | 
+Regional Head to be mapped | 51006247
+Zonal Head to be mapped | E11001891
+Sub-Zonal Head (RSM) to be mapped | E11001892
+Area Sales Manager to be mapped | E1200125
+Sales Officer to be mapped | E2600025
+Sales Promoter to be mapped | 
+Sales Promoter Number | 
+Internal control code | 
+SAP CODE | 
+Initiator Name | SUBANKAR DAS
+
+
+=== PAGE 4 - WORDS ===
+Logistics team to vet the T zone selected by No
+Sales Officer
+Selection of Available T Zones from T Zone 7941030002 - DALU
+Master list, if found.
+If NEW T Zone need to be created, details
+to be provided by Logistics team
+Date of Appointment 29-12-2025
+Other Details
+Delivering Plant
+Plant Name
+Plant Code
+Incoterns
+Incoterns
+Incoterns Code
+Security Deposit Amount details to filled
+up, as per checque received by Customer /
+Dealer
+Credit Limit (In Rs.)
+Regional Head to be mapped 51006247
+Zonal Head to be mapped E11001891
+Sub-Zonal Head (RSM) to be mapped E11001892
+Area Sales Manager to be mapped E1200125
+Sales Officer to be mapped E2600025
+Sales Promoter to be mapped
+Sales Promoter Number
+Internal control code
+SAP CODE
+Initiator Name SUBANKAR DAS
+
+
+
+=== PAGE 5 - LAYOUT ===
+                                                                                  
+  Initiator Email ID              subankardas@starcement.co.in                    
+                                                                                  
+  Initiator Mobile Number         7005083077                                      
+                                                                                  
+                                                                                  
+  Created By Customer UserID      E2600025                                        
+                                                                                  
+  Sales Head Name                 Nabarun Chaterjee                               
+                                                                                  
+                                                                                  
+  Sales Head Email                nabarunchatterjee@starcement.co.in              
+                                                                                  
+  Sales Head Mobile Number        9830778660                                      
+                                                                                  
+                                                                                  
+  Extra2                                                                          
+                                                                                  
+                                   Duplicity Check                                
+                                                                                  
+                                                                                  
+  PAN Result                      N                                               
+                                                                                  
+  Mobile Number Result            N                                               
+                                                                                  
+  Email Result                    N                                               
+                                                                                  
+                                                                                  
+  GST Result                      N                                               
+                                                                                  
+  Final Result                    False                                           
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+
+=== PAGE 5 - STANDARD ===
+Initiator Email ID subankardas@starcement.co.in
+Initiator Mobile Number 7005083077
+Created By Customer UserID E2600025
+Sales Head Name Nabarun Chaterjee
+Sales Head Email nabarunchatterjee@starcement.co.in
+Sales Head Mobile Number 9830778660
+Extra2
+Duplicity Check
+PAN Result N
+Mobile Number Result N
+Email Result N
+GST Result N
+Final Result False
+
+=== PAGE 5 - TABLES ===
+Initiator Email ID | subankardas@starcement.co.in
+Initiator Mobile Number | 7005083077
+Created By Customer UserID | E2600025
+Sales Head Name | Nabarun Chaterjee
+Sales Head Email | nabarunchatterjee@starcement.co.in
+Sales Head Mobile Number | 9830778660
+Extra2 | 
+Duplicity Check | 
+PAN Result | N
+Mobile Number Result | N
+Email Result | N
+GST Result | N
+Final Result | False
+
+
+=== PAGE 5 - WORDS ===
+Initiator Email ID subankardas@starcement.co.in
+Initiator Mobile Number 7005083077
+Created By Customer UserID E2600025
+Sales Head Name Nabarun Chaterjee
+Sales Head Email nabarunchatterjee@starcement.co.in
+Sales Head Mobile Number 9830778660
+Extra2
+Duplicity Check
+PAN Result N
+Mobile Number Result N
+Email Result N
+GST Result N
+Final Result False
+
+

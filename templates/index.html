@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF to Excel Automation</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        /* Button container styling */
+        .button-group {
+            display: flex;
+            gap: 15px; /* space between buttons */
+            justify-content: center;
+            margin-top: 15px;
+            flex-wrap: wrap; /* wrap on smaller screens */
+        }
+
+        /* Individual button colors */
+        .upload {
+            background-color: #007bff; /* blue */
+        }
+
+        .process {
+            background-color: #ffc107; /* amber */
+        }
+
+        .download {
+            background-color: #28a745; /* green */
+        }
+
+        /* Common button styling */
+        .button-group button {
+            padding: 10px 20px;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .button-group button:hover {
+            opacity: 0.85;
+        }
+
+        /* Make <a> button inline-flex so it matches others */
+        .button-group a {
+            display: inline-flex;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📄 PDF to Excel Automation</h2>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for msg in messages %}
+                <div class="message">{{ msg }}</div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+
+    <div class="button-group">
+        <!-- Manual PDF Upload -->
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="pdf" required>
+            <button type="submit" class="upload">Upload PDF</button>
+        </form>
+
+        <!-- Process All PDFs from URLs -->
+        <form action="/process_all" method="POST">
+            <button type="submit" class="process"> Process All PDFs from URLs</button>
+        </form>
+
+        <!-- Download Excel -->
+        <a href="/download">
+            <button type="button" class="download">⬇ Download Excel</button>
+        </a>
+    </div>
+</div>
+
+{% if extracted_data %}
+<div class="table-container">
+    <h3> Extracted Data Preview</h3>
+    <table>
+        <tr>
+            <th>Field</th>
+            <th>Value</th>
+        </tr>
+        {% for key, value in extracted_data.items() %}
+        <tr>
+            <td>{{ key }}</td>
+            <td>{{ value }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+{% endif %}
+
+</body>
+</html>

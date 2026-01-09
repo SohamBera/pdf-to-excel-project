@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MANCH TECHNOLOGIES PRIVATE LTD</title>
+  <link href="/login/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Raleway" />
+  <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Exo+2:300,500,600" />
+
+  <link href="/login/vendor/bootstrap/css/bootstrap-2874730235.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css">
+  <link rel="stylesheet" type="text/css" href="/public/styles/pnotify-b13ebe2be0.custom.min.css">
+
+  <link href="/login/css/style-e2485b2f79.css" rel="stylesheet">
+  <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  <!-- <script src="../public/js/detect-mobile-c02b4ab9a6.js"></script>
+  <script type="text/javascript">
+    if (window.mobile_mode) {
+      window.location.href = '/esign/mobile_login.html';
+    }
+  </script> -->
+  <!-- css -->
+  <link rel="stylesheet" href="/login/css/plyr-8998b49a89.min.css">
+  <link rel="stylesheet" href="/login/css/theme-5c8d582896.css">
+  <link rel="stylesheet" href="/login/css/custom-f60be8d7b5.css">
+  <link rel="stylesheet" href="/login/css/login-2b6e3e0941.css">
+  <script src="https://www.google.com/recaptcha/api.js?onload=onloadCallback&render=explicit" async defer></script>
+  <style>
+    .fs {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: auto;
+    }
+
+    .uk-alert .uk-close:after {
+      margin-top: 0px;
+    }
+
+    .borderAround {
+      border: 1px solid darkgrey;
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .otpCol {
+      padding: 0.5rem;
+    }
+
+    .otpInput {
+      width: 50px;
+      height: 60px;
+      box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.16);
+      background-color: #e8f0fe;
+      text-align: center;
+      color: #000;
+      font-family: 'AcariSans-Bold', sans-serif;
+      font-size: 26px;
+      font-weight: 500;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: normal;
+      letter-spacing: normal;
+      border: none;
+    }
+
+    .remove-focus-OTP-border {
+      border: 1px solid #318be3 !important;
+      outline: none !important;
+    }
+
+    .otpInput:focus,
+    .otpInput:hover {
+      border: 1px solid #318be3 !important;
+    }
+  </style>
+</head>
+
+<body style="padding: 0;">
+  <main class="fs">
+    <div class="container">
+      <div class="card card-container">
+        <div class="row text-center">
+          <!-- Default Login -->
+          <div class="col-sm-4 col-sm-offset-4 js-loginForm borderAround" id="login">
+            <span class="otpVerifyElems pull-left" style="margin-top:20px;margin-right: -30px; display:none;"> <button
+                type="submit" data-bind="click:submit" class="btn btn-block backOTPButton"
+                style=" border: none;background-color: inherit;outline: none;box-shadow: none;" id="backOTPButton"><img
+                  class="otpBackBtn" src="images/otpBackBtn.svg" alt=""
+                  style="height: 30px !important;cursor:pointer;"></button>
+            </span>
+            <p class="text-center defaultCompanyAttr">
+              <a href="../login"><img class="mainCompanyLogo" src="" height="50" alt=""
+                  style="height: 50px !important;"></a>
+            </p>
+            <span class="text-center logoCompanyAttr hide">
+              <a href="../esign" style="float: left;"><img src="images/logo.svg" height="50" alt=""
+                  style="height: 40px !important;"></a>
+              <a href="../esign" style="float: right;"><img src="" class="companyLogo" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+            </span>
+            <h2 style="font-family: 'AcariSans-Bold',sans-serif;" class="loginElems">Log In</h2>
+            <h2 style="font-family: 'AcariSans-Bold',sans-serif; margin-bottom: 0.5rem;display:none;"
+              class="otpVerifyElems">OTP Verification
+            </h2>
+            <div class="otpVerifyElems" style="font-size:16px;  display:none;" id="mfaMessage">
+            </div>
+            <!-- <div class="otpVerifyElems" style="font-size:16px;  display:none;">
+              <b ></b>
+            </div> -->
+            <div class="alert-msg">
+            </div>
+            <form class="otpVerifyElems" style="padding-top:2rem; display:none;">
+              <div class="form-group" style="padding-bottom: 2rem;">
+                <div class="row otpDigitsRow" style="padding-left: 0.5rem;padding-right: 0.5rem;padding-top: 0rem;">
+                  <input type="text" style="display:none;" class="otpInputValBox">
+                  <div class=" col-xs-2 otpCol 11">
+                    <input type="text" inputmode="numeric" autofocus maxlength="1" style=" border: solid 1px #318be3;"
+                      class="otpInput autotabbed" id="firstOTPInput" onkeypress="return onlyNumberKey(event)"
+                      onkeyup="focusNextOTPInput('secondOTPInput')" />
+                  </div>
+                  <div class="col-xs-2 otpCol 12">
+                    <input type="text" inputmode="numeric" maxlength="1" class="otpInput autotabbed" id="secondOTPInput"
+                      onkeypress="return onlyNumberKey(event)" onkeyup="focusNextOTPInput('thirdOTPInput')" />
+                  </div>
+                  <div class="col-xs-2 otpCol 13">
+                    <input type="text" inputmode="numeric" maxlength="1" class="otpInput autotabbed" id="thirdOTPInput"
+                      onkeypress="return onlyNumberKey(event)" onkeyup="focusNextOTPInput('fourthOTPInput')" />
+                  </div>
+                  <div class="col-xs-2 otpCol 14">
+                    <input type="text" inputmode="numeric" maxlength="1" class="otpInput autotabbed" id="fourthOTPInput"
+                      onkeypress="return onlyNumberKey(event)" onkeyup="focusNextOTPInput('fifthOTPInput')" />
+                  </div>
+                  <div class="col-xs-2 otpCol 15">
+                    <input type="text" inputmode="numeric" maxlength="1" class="otpInput autotabbed" id="fifthOTPInput"
+                      onkeypress="return onlyNumberKey(event)" onkeyup="focusNextOTPInput('sixthOTPInput')" />
+                  </div>
+                  <div class="col-xs-2 otpCol 16">
+                    <input type="text" inputmode="numeric" maxlength="1" class="otpInput autotabbed lastOTPInput"
+                      id="sixthOTPInput" id="sixthOTPInput" onkeypress="return onlyNumberKey(event)"
+                      onkeyup="focusNextOTPInput()" />
+                  </div>
+                </div>
+                <div style="color:#b53e39; font-size: 16px; font-weight: 500; display:none;" id="inValidOTPMessage">
+                  (Incorrect OTP, please
+                  enter correct OTP)
+                </div>
+              </div>
+              <div class="form-group text-center " style="margin-top: 10px;padding-left: 2rem;display:none;"
+                id="OTPSuccessGroup">
+                <div
+                  style="padding-top: 0.5rem;width: 300px; height: 40px;border-radius: 2px;background-color: #089a6c;color: #fff;font-size: 16px;font-weight: 600;"
+                  id="otpSuccessLabel" class="row">
+                  <div class="col-md-2 col-xs-2"><img src="images/OTPSuccessIcon.svg" /></div>
+                  <div class="col-md-10 col-xs-10">OTP
+                    Verified
+                    Successfully!</div>
+                </div>
+              </div>
+              <div class="form-group" id="OTPSubmitGroup">
+                <div>
+                  <button type="submit" data-bind="click:submit"
+                    class="btn btn-danger btn-block js-login submitOTPButton" id="submitOTPButton">Submit</button>
+                </div>
+                <div>
+                  <p style="display:none;font-size: 16px;font-weight: 500;color: rgb(192, 60, 55);padding-top: 1rem;"
+                    id="resendOTPTimer">
+                    Resend OTP in : <span id="resendOTPTimerCount"></span></p>
+                  <p id="resendOTPBtn"><button type="submit" data-bind="click:submit"
+                      class="btn btn-block resendOTPButton" style="background-color: inherit;
+                      font-size: 16px;
+                      font-weight: 500;
+                      color: rgb(192, 60, 55);
+                      cursor: pointer;
+                      border: none;outline: none;box-shadow: none;" id="resendOTPButton">Resend OTP</button>
+                  </p>
+                </div>
+              </div>
+            </form>
+            <form class="loginElems">
+              <div class="form-group">
+                <input class="form-control input-lg" name="userName" data-bind="value: userName" placeholder="Email"
+                  size="18" type="email" required>
+              </div>
+              <div class="form-group">
+                <input class="form-control input-lg" name="password" placeholder="Password"
+                  data-bind="value: userPassword" size="18" maxlength="20" type="password" required>
+              </div>
+              <div class="form-group">
+                <div id="recaptchaGoogle" style="padding-left: 1.2rem;"></div>
+                <div style="margin-top: 10px;">
+                  <button type="submit" class="btn btn-danger btn-block js-login" id="loginButton">Log In</button>
+                </div>
+                <div class="spinner" style="display: none;">
+                  <div class="bounce1"></div>
+                  <div class="bounce2"></div>
+                  <div class="bounce3"></div>
+                </div>
+                <p><a href="#" id="linkForgot">Forgot your password?</a></p>
+                <div style="margin-top: 10px;">
+                  <p class="actionButtons hide">Or login with</p>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButton1"><img src=""
+                      id="authButton1Image" style="margin-right: 5px;"><span id="authButton1Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButton2"><img src=""
+                      id="authButton2Image" style="margin-right: 5px;"><span id="authButton2Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButton3"><img src=""
+                      id="authButton3Image"><span id="authButton3Text"></span></a>
+                </div>
+              </div>
+            </form>
+
+          </div>
+          <!-- Default Login End -->
+
+          <!-- SSO Login -->
+          <div class="col-sm-4 col-sm-offset-4 js-ssoLoginForm borderAround hide loginElems" id="login">
+            <p class="text-center defaultCompanySSOAttr">
+              <a href="../esign"><img src="images/logo.svg" height="50" alt="" style="height: 50px !important;"></a>
+            </p>
+            <span class="text-center logoCompanySSOAttr hide">
+              <a href="../esign" style="float: left;"><img src="images/logo.svg" height="50" alt=""
+                  style="height: 40px !important;"></a>
+              <a href="../esign" style="float: right;"><img src="" class="companySSOLogo" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+            </span>
+
+            <form>
+              <div class="form-group">
+                <div style="margin-top: 10px;">
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonSSO1"><img src=""
+                      id="authButtonSSO1Image" style="margin-right: 5px;"><span id="authButtonSSO1Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonSSO2"><img src=""
+                      id="authButtonSSO2Image" style="margin-right: 5px;"><span id="authButtonSSO2Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonSSO3"><img src=""
+                      id="authButtonSSO3Image"><span id="authButtonSSO3Text"></span></a>
+                </div>
+              </div>
+            </form>
+
+
+
+          </div>
+          <!-- SSO Login End  -->
+
+
+
+          <div class="col-sm-4 col-sm-offset-4 hide borderAround loginElems" id="forgot">
+            <p class="text-center"><a href="../esign"><img src="images/logo.svg" height="50" alt=""
+                  style="height: 50px !important;"></a>
+            </p>
+            <h2 style="font-family: 'AcariSans-Bold',sans-serif;">Forgot Password</h2>
+            <div class="alert-msg">
+            </div>
+            <form>
+              <div class="form-group">
+                <input class="form-control input-lg" id="forgotEmail" name="userName" placeholder="Email" size="18"
+                  type="email">
+              </div>
+              <div class="form-group">
+                <div id="recaptchaGoogleForgotPass" style="padding-left:1.2rem;padding-bottom: 1rem;"></div>
+                <button type="submit" class="btn btn-danger js-login js-forgotPasswordSubmit"
+                  id="forgotPasswordSubmit">Send Password</button>
+                <div class="spinner" style="display: none;">
+                  <div class="bounce1"></div>
+                  <div class="bounce2"></div>
+                  <div class="bounce3"></div>
+                </div>
+              </div>
+            </form>
+            <p><a class="js-login" id="linkLogin">Login</a></p>
+          </div>
+          <div class="col-sm-4 col-sm-offset-4 js-specialLogin1 hide borderAround loginElems" id="specialLogin1">
+            <p class="text-center"><a href="../esign"><img src="images/logo.svg" height="50" alt=""
+                  style="height: 50px !important;"></a>
+            </p>
+            <!-- <h2 style="font-family: 'AcariSans-Bold',sans-serif;">Log In</h2> -->
+            <div class="alert-msg">
+            </div>
+            <form>
+              <div class="form-group">
+                <input class="form-control input-lg" id="companyCode" name="companyCode" placeholder="Company code"
+                  size="18" type="text">
+              </div>
+              <div class="form-group">
+                <button type="submit" class="btn btn-danger js-login js-companyCodeSubmit">Proceed</button>
+                <div class="spinner" style="display: none;">
+                  <div class="bounce1"></div>
+                  <div class="bounce2"></div>
+                  <div class="bounce3"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+          <!-- Custom Login Start -->
+          <div class="col-sm-4 col-sm-offset-4 js-specialLogin2 js-customLoginForm hide borderAround loginElems"
+            id="specialLogin2">
+            <p class="text-center">
+              <a style="float: left;"><img src="images/logo.png" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+              <a style="float: right;"><img src="" class="companyCustomLogo" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+            </p>
+            <h2 style="font-family: 'AcariSans-Bold',sans-serif;margin-top: 50px;">Log In</h2>
+            <div class="alert-msg">
+            </div>
+            <form>
+              <div class="form-group">
+                <div class="customLoginButtonTop hide" style="margin-top: 10px;">
+                </div>
+              </div>
+              <div class="form-group">
+                <label id="labelUser"><span class="userNameLabel"></span>&nbsp;<span class="required">*</span></label>
+                <input class="form-control input-lg" id="userNameInput" name="userNameInput"
+                  data-bind="value: userNameInput" placeholder="" size="18" type="text" required>
+              </div>
+              <div class="form-group">
+                <label id="labelUser"><span class="userPasswordLabel"></span>&nbsp;<span
+                    class="required">*</span></label>
+                <input class="form-control input-lg" id="userPasswordInput" name="userPasswordInput" placeholder=""
+                  data-bind="value: userPasswordInput" size="18" type="password" required>
+              </div>
+              <div class="form-group">
+                <button type="submit" class="btn btn-danger btn-block js-login js-customLoginSubmit">Log In</button>
+                <div class="customLoginButtonBottom" style="margin-top: 10px;">
+                  <p class="actionCustomButtons hide">Or login with</p>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonCustom1"><img
+                      src="" id="authButtonCustom1Image" style="margin-right: 5px;"><span
+                      id="authButtonCustom1Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonCustom2"><img
+                      src="" id="authButtonCustom2Image" style="margin-right: 5px;"><span
+                      id="authButtonCustom2Text"></span></a>
+                  <a class="btn btn-block js-authBtn hide" onclick="authBtnAction(this)" id="authButtonCustom3"><img
+                      src="" id="authButtonCustom3Image" style="margin-right: 5px;"><span
+                      id="authButtonCustom3Text"></span></a>
+                  <p class="actionCustomButtonsBottom hide">Or login with</p>
+                </div>
+                <div class="spinner" style="display: none;">
+                  <div class="bounce1"></div>
+                  <div class="bounce2"></div>
+                  <div class="bounce3"></div>
+                </div>
+              </div>
+            </form>
+            <p><a href="#" id="linkCustomForgot">Forgot password?</a></p>
+          </div>
+          <!-- Custom Login End -->
+          <div class="col-sm-4 col-sm-offset-4 hide borderAround loginElems" id="forgotCustomLogin">
+            <p class="text-center">
+              <a href="../esign" style="float: left;"><img src="images/logo.svg" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+              <a href="../esign" style="float: right;"><img src="" class="companyForgotCustomLogo" height="50" alt=""
+                  style="height: 40px !important;padding: 4px;"></a>
+            </p>
+            <h2 style="font-family: 'AcariSans-Bold',sans-serif;margin-top: 50px;font-size: 24px;">Forgot Password</h2>
+            <div class="alert-msg">
+            </div>
+            <form>
+              <div class="form-group">
+                <label id="labelUser"><span class="userForgotNameLabel"></span>&nbsp;<span
+                    class="required">*</span></label>
+                <input class="form-control input-lg" id="forgotUserNameInput" name="userName" placeholder="" size="18"
+                  type="email">
+              </div>
+              <div class="form-group">
+                <button type="submit" class="btn btn-danger js-login js-forgotCustomPasswordSubmit">Send
+                  Password</button>
+                <div class="spinner" style="display: none;">
+                  <div class="bounce1"></div>
+                  <div class="bounce2"></div>
+                  <div class="bounce3"></div>
+                </div>
+              </div>
+            </form>
+            <p><a class="js-login" id="linkCustomLogin">Login</a></p>
+          </div>
+          <div class="col-sm-4 col-sm-offset-4 loginElems" id="companySpeciallogin">
+            <!-- <p class="specialLinkPosition companySpecial"><a class="specialCompanyLogin">Company Id
+                Login?</a>
+            </p> -->
+          </div>
+          <div class="col-sm-4 col-sm-offset-4 loginElems" id="companySpeciallogin">
+            <p class="specialLinkPosition defaultSpecial hide"><a class="specialDefaultLogin">Default
+                Login?</a>
+            </p>
+          </div>
+
+        </div>
+      </div><!-- /card-container -->
+    </div><!-- /container -->
+  </main>
+  <script src="/login/vendor/jquery/jquery-4f252523d4.min.js"></script>
+  <script src="/login/vendor/bootstrap/js/bootstrap-5869c96cc8.min.js"></script>
+  <script src="../bower_components/jquery.cookie/jquery-d5528dde00.cookie.js"></script>
+  <script type="text/javascript" src="/public/js/pnotify-12aea2ad27.custom.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/knockout/3.4.1/knockout-min.js"></script>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js"></script> -->
+  <script src="/public/lib/crypto-js-2ca03ad878.min.js"></script>
+  <script src="/login/js/loginModel-9c4b292d00.js" type="text/javascript"></script>
+  <script src="/public/js/disableDeveloperTool-4ff1423a48.js"></script>
+  <script src="/public/js/restrictSpecialCharacter-426d121c8a.js"></script>
+  <script>
+    function getDataSiteKeyVal() {
+      var dataSiteKeyValue = '';
+      if (['uat.localhost', 'qa.localhost', 'uat.upl.localhost'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6Lf5SpoUAAAAABf6b7fu0dJToE9zdm8ic6EZxKA_';
+      } else if (window.location.hostname == 'dev.manchtech.com') {
+        dataSiteKeyValue = '6LcWg5oUAAAAAEOlY9Ra2jQxQHB7ZR1PL5lCcNRi';
+      } else if (['uat.manchtech.com', 'hotfix.manchtech.com', 'uat.htc.manchtech.in', 'reckitt.manchtech.in', 'qa.manchtech.com', 'uat.upl.manchtech.in'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+      } else if (['www.manchtech.com', 'manchtech.com', 'htc.manchtech.in', 'upl.manchtech.in'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+      } else if (window.location.hostname == 'partner-with-us.swiggy.com') {
+        dataSiteKeyValue = '6LfFsKcUAAAAAKTpA2GAEziYjcBpaGgEY4TUQ43D';
+      } else if (window.location.hostname == 'uat.swiggy.manchtech.in') {
+        dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+      } else if (window.location.hostname == 'uat2.swiggy.manchtech.in') {
+        dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+      } else if (['giftsmiles-uat.woohoo.in', 'giftsmiles-uat.qwikcilver.com', 'giftsmiles.qwikcilver.com'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6Lf8SyEaAAAAACh8yQ6OQ_-Fx48ivqDpPxvExWY-';
+      } else if (['amazonselfserveuatonboarding.woohoo.in', 'amazonselfserve.signup.woohoo.in'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6LciHvAbAAAAADrnqWvE4UaEArNVsuTYGog-wUiR';
+      } else if (['manchtech.co.in', 'coke-uat.manchtech.co.in', 'www.manchtech.co.in', 'ccbpi.manchtech.com', 'www.ccbpi.manchtech.com', 'uat-ccbpi.manchtech.com'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6LfZCnwpAAAAAKsDWcZp16Pz9wSv8GI1ma8BUKbW';
+      } else if (['giftsmiles-uat.woohoo.in', 'giftsmiles-uat.qwikcilver.com', 'giftsmiles.qwikcilver.com', 'register.qwikcilver.com', 'dbtvalidation.wohoo.in', 'duluxpromise.wohoo.in', 'hindwarefans.wohoo.in', 'panstatus.wohoo.in', 'godrej.wohoo.in', 'josh.wohoo.in', 'cromptonkitchenappliances.wohoo.in', 'registeruat.qwikcilver.com', 'dbtvalidation-uat.wohoo.in', 'uat.wohoo.in', 'godrej-uat.wohoo.in', 'josh-uat.wohoo.in', 'cromptonkitchenappliances-uat.wohoo.in'].includes(window.location.hostname)) {
+        dataSiteKeyValue = '6Lf8SyEaAAAAACh8yQ6OQ_-Fx48ivqDpPxvExWY-';
+      }
+
+      return dataSiteKeyValue;
+    }
+    $(document).ready(function () {
+
+      $('#linkForgot').click(function (e) {
+        e.preventDefault();
+        $('#forgot').removeClass('hide');
+        $('#login').addClass('hide');
+
+        var forgotPasswordCaptchaEnable = true;
+        if (forgotPasswordCaptchaEnable) {
+          var dataSiteKeyValue = getDataSiteKeyVal();
+          grecaptcha.render('recaptchaGoogleForgotPass', {
+            'sitekey': dataSiteKeyValue,
+            'callback': enableBtn
+          });
+          document.getElementById("forgotPasswordSubmit").disabled = true;
+
+          function enableBtn(data) {
+            document.getElementById("forgotPasswordSubmit").disabled = false;
+          }
+        }
+
+      });
+      $('#linkLogin').click(function (e) {
+        e.preventDefault();
+        $('#forgot').addClass('hide');
+        $('#login').removeClass('hide');
+      });
+      $('.companySpecial').click(function (e) {
+        e.preventDefault();
+        $('.js-specialLogin1').removeClass('hide');
+        $('.defaultSpecial').removeClass('hide');
+        $('#login').addClass('hide');
+        $('#forgot').addClass('hide');
+        $('.companySpecial').addClass('hide');
+      });
+      $('.defaultSpecial').click(function (e) {
+        e.preventDefault();
+        $('.js-specialLogin1').addClass('hide');
+        $('.js-specialLogin2').addClass('hide');
+        $('#forgot').addClass('hide');
+        $('.defaultSpecial').addClass('hide');
+        $('#login').removeClass('hide');
+        $('.companySpecial').removeClass('hide');
+        localStorage.clear();
+        sessionStorage.clear();
+        document.location.href = '/login';
+      });
+      $('#linkCustomForgot').click(function (e) {
+        e.preventDefault();
+        $('#forgotCustomLogin').removeClass('hide');
+        $('#specialLogin2').addClass('hide');
+      });
+      $('#linkCustomLogin').click(function (e) {
+        e.preventDefault();
+        $('#forgotCustomLogin').addClass('hide');
+        $('#specialLogin2').removeClass('hide');
+      });
+    });
+  </script>
+  <!-- Google recaptcha script -->
+  <script>
+    var captchaEnable = false;
+
+    if (captchaEnable) {
+      var dataSiteKeyValue = '';
+      var onloadCallback = function () {
+
+        if (['uat.localhost', 'qa.localhost', 'uat.upl.localhost'].includes(window.location.hostname)) {
+          dataSiteKeyValue = '6Lf5SpoUAAAAABf6b7fu0dJToE9zdm8ic6EZxKA_';
+        } else if (window.location.hostname == 'dev.manchtech.com') {
+          dataSiteKeyValue = '6LcWg5oUAAAAAEOlY9Ra2jQxQHB7ZR1PL5lCcNRi';
+        } else if (['uat.manchtech.com', 'hotfix.manchtech.com', 'uat.htc.manchtech.in', 'reckitt.manchtech.in', 'qa.manchtech.com', 'uat.upl.manchtech.in'].includes(window.location.hostname)) {
+          dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+        } else if (['www.manchtech.com', 'manchtech.com', 'htc.manchtech.in', 'upl.manchtech.in'].includes(window.location.hostname)) {
+          dataSiteKeyValue = '6Lf63KIUAAAAAHHSUiOFtkt6OW0qaq_T7gGwC0sS';
+        } else if (window.location.hostname == 'partner-with-us.swiggy.com') {
+          dataSiteKeyValue = '6LfFsKcUAAAAAKTpA2GAEziYjcBpaGgEY4TUQ43D';
+        }
+        if (dataSiteKeyValue) {
+          grecaptcha.render('recaptchaGoogle', {
+            'sitekey': dataSiteKeyValue,
+            'callback': enableBtn
+          });
+        };
+        document.getElementById("loginButton").disabled = true;
+
+        function enableBtn(data) {
+          document.getElementById("loginButton").disabled = false;
+        }
+      }
+    }
+
+  </script>
+  <script>
+    if (top.location != self.location) {
+      $('body').html('<div class="text-center" style="color:red;padding:20px">Not Allowed to Load in IFRAME</div>');
+
+    }
+  </script>
+  <script>
+    function preventBack() {
+      window.history.forward();
+    }
+
+    setTimeout("preventBack()", 0);
+
+    window.onunload = function () { null };
+  </script>
+
+</body>
+
+</html>
