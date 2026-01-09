@@ -4,8 +4,8 @@
 # ⚠️ IMPORTANT: Do NOT commit this file to git/github
 # Add 'credentials.py' to your .gitignore file
 
-MANCHTECH_USERNAME = "subhasisghosh@starcement.co.in"
-MANCHTECH_PASSWORD = "Subh@1993"
+MANCHTECH_USERNAME = ""
+MANCHTECH_PASSWORD = ""
 
 # Example:
 # MANCHTECH_USERNAME = "santoshmayanglambam@starcement.co.in"
