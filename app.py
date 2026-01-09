@@ -27,8 +27,8 @@ if not EXCEL_FILE:
     raise FileNotFoundError("No Excel file found in data folder")
 
 # Manchtech credentials
-MANCHTECH_USERNAME = "subhasisghosh@starcement.co.in"
-MANCHTECH_PASSWORD = "Subh@1993"
+MANCHTECH_USERNAME = ""
+MANCHTECH_PASSWORD = ""
 
 
 def process_single_pdf(pdf_path):
